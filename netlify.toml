@@ -1,0 +1,10 @@
+[build]
+command = "npm run build"
+functions = "netlify/functions"
+publish = ".next"
+
+[build.environment]
+NODE_VERSION = "18"
+NPM_VERSION = "10"
+NODE_OPTIONS = ""
+SKIP_INVALID_PREBUILD_ERROR = "true"
